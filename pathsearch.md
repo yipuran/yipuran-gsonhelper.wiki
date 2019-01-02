@@ -44,7 +44,7 @@ Ver4.3 より、より、追加された default の compute メソッド
 
    default void compute(List&lt;String&gt; keylist, String jsonstring)
 
-を使用すれなら、
+を使用するなら、
 ```java
 JsonPathSearch.of(je->{
    je.ifPresent(e->{
