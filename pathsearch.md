@@ -36,3 +36,17 @@ JsonPathSearch.of(je->{
    });
 }).compute("a.b.num", reader);
 ```
+Ver4.3 より、より、追加された default の compute メソッド
+   default void compute(List&lt;String&gt; keylist, JsonElement je)
+   default void compute(List&lt;String&gt; keylist, Reader reader)
+   default void compute(List&lt;String&gt; keylist, String jsonstring)
+を使用すれなら、
+```java
+JsonPathSearch.of(je->{
+   je.ifPresent(e->{
+      e.getAsJsonArray().forEach(t->{
+         System.out.println( t.getAsInt() );
+      });
+   });
+}).compute(Arrays.asList("a", "b", "num"), reader);
+```
