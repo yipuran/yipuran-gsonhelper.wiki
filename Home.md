@@ -10,13 +10,13 @@ Map<String, Object> map
 ## LocalDate Adapter
 ```java
 Gson gson = new GsonBuilder()
-.registerTypeAdapter(LocalDate.class, LocalDateAdapter.create(()->DateTimeFormatter.ofPattern("yyyy/MM/dd")))
+.registerTypeAdapter(LocalDate.class, LocalDateAdapter.of("yyyy/MM/dd"))
 .create();
 ```
 ## LocalDateTime Adapter
 ```java
 Gson gson = new GsonBuilder()
-.registerTypeAdapter(LocalDateTime.class, LocalDateTimeAdapter.create(()->DateTimeFormatter.ofPattern("yyyy/MM/dd HH:mm:ss.SSS"")))
+.registerTypeAdapter(LocalDateTime.class, LocalDateTimeAdapter.of("yyyy/MM/dd HH:mm:ss.SSS"))
 .create();
 ```
 ## NULL→"" 変換用 String ＆ Integerアダプタファクトリ
@@ -36,3 +36,4 @@ Gson gson = new GsonBuilder()
 #### [JSONキーPATHによるJsonElement抽出](pathsearch.md)
 #### [JSON書式判定](patternvalidate.md)
 #### [除外アノテーション](excludeanotate.md)
+#### [汎用デシリアライズ](genericdeserialize.md)
