@@ -33,7 +33,7 @@ JSON
 Item.class として読み取る。JsonReader reader は生成されている。
 ```java
 JsonArrayParseBuilder.<Item>of(new GsonBuilder().serializeNulls()
-	.registerTypeAdapter(LocalDateTime.class, LocalDateTimeAdapter.of("yyyy/MM/dd HH:mm:ss"))
+ .registerTypeAdapter(LocalDateTime.class, LocalDateTimeAdapter.of("yyyy/MM/dd HH:mm:ss"))
 , TypeToken.get(Item.class).getType())
 .path("group", "itemlist")
 .build()
