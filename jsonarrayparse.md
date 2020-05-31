@@ -14,20 +14,22 @@
 JSON
 ```json
 {
-   "itemlist":[
-      {
-         "name": "A",
-         "flag": true,
-         "time": "2020/06/05 22:14:25"
-      },
+  "group":{
+    "title": "alpha",
+    "itemlist":[
+       {
+          "name": "A",
+          "flag": true,
+          "time": "2020/06/05 22:14:25"
+       },
       //  大量に、要素が並んでいる。。。
-      //
-      {
-         "name": "xxx",
-         "flag": true,
-         "time": "2020/06/04 08:54:09"
-      }
-   ]
+       {
+          "name": "xxxx",
+          "flag": true,
+          "time": "2020/06/04 08:54:09"
+       }
+    ]
+  }
 }
 ```
 Item.class として読み取る。JsonReader reader は生成されている。
