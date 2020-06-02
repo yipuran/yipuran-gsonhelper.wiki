@@ -1,3 +1,6 @@
+## Javadoc
+[yipuran-gsonhelper-doc.zip](https://github.com/yipuran/yipuran-gsonhelper/files/4717222/yipuran-gsonhelper-doc.zip)
+
 ## GenericMapDeserializer の使用方法
 ```java
 Gson gson = new GsonBuilder()

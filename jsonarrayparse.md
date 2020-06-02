@@ -38,7 +38,7 @@ JsonArrayParseBuilder.<Item>of(new GsonBuilder().serializeNulls()
  .registerTypeAdapter(LocalDateTime.class, LocalDateTimeAdapter.of("yyyy/MM/dd HH:mm:ss"))
 , TypeToken.get(Item.class).getType())
 .path("group", "itemlist")
-.build()
+.create()
 .execute(reader, t->{
 	　// t = Item
 });
