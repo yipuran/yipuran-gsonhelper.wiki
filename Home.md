@@ -1,5 +1,5 @@
 ## Javadoc
-[yipuran-gsonhelper-doc.zip](https://github.com/yipuran/yipuran-gsonhelper/files/4774297/yipuran-gsonhelper-doc.zip)
+[yipuran-gsonhelper-doc.zip](https://github.com/yipuran/yipuran-gsonhelper/files/4874424/yipuran-gsonhelper-doc.zip)
 
 ## GenericMapDeserializer の使用方法
 ```java
@@ -42,3 +42,4 @@ Gson gson = new GsonBuilder()
 #### [汎用デシリアライズ](genericdeserialize)
 #### [MalformedExceptionの捕捉](malformedcatch)
 #### [Big JSON Arrayの読込み](jsonarrayparse)
+#### [AutoPathSerializer](AutoPathSerializer)
