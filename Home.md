@@ -1,5 +1,5 @@
 ## Javadoc
-[yipuran-gsonhelper-doc.zip](https://github.com/yipuran/yipuran-gsonhelper/files/4874424/yipuran-gsonhelper-doc.zip)
+[yipuran-gsonhelper-doc.zip](https://github.com/yipuran/yipuran-gsonhelper/files/5009990/yipuran-gsonhelper-doc.zip)
 
 ## GenericMapDeserializer の使用方法
 ```java
