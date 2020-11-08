@@ -28,6 +28,7 @@ null は、そのままnullとして参照するので、long , double , boolean
 
 ## 使用例
 sample.json
+
 ```json
 {
    "title": "title-message",
@@ -35,19 +36,18 @@ sample.json
    "rule":{
       "required": true,
       "value": 16,
-      "group:[
-          "Red", "Green", "Blue"
-      ],
+      "group: [ "Red", "Green", "Blue" ],
       "subset":{
           "name": "apple",
           "active": false,
           "price": 180,
           "width": 12.32,
-          "score":[ 12, 34, 87 ]
+          "score": [ 12, 34, 87 ]
       }
    }
 }
 ```
+
 **org.yipuran.gsonhelper.serialize.GenericMapDeserializer** をデシリアライザに指定して
 gson を用意して、JSON を fromJson で読込む。
 ```java
